@@ -11,9 +11,6 @@ build/
 .DS_Store
 *.sqlite
 *.db
-outputs/*.csv
-outputs/*.png
-images/*.png
 reports/*.txt
 reports/*.xlsx
 .ipynb_checkpoints/
